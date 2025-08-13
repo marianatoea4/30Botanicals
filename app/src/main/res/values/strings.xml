@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Botanicals</string>
+    <string name="about">About:</string>
+
+    <string name="flower1">Lavander</string>
+    <string name="name1">Lavandula</string>
+
+    <string name="flower2">Sunflower</string>
+    <string name="name2">Helianthus annuus</string>
+
+    <string name="flower3">Tulip</string>
+    <string name="name3">Tulipa</string>
+
+    <string name="flower4">Hibiscus</string>
+    <string name="name4">Hibiscus rosa-sinensis</string>
+
+    <string name="flower5">Iris</string>
+    <string name="name5">Iris germanica</string>
+
+    <string name="flower6">Daisy</string>
+    <string name="name6">Bellis perennis</string>
+
+    <string name="flower7">Gardenia</string>
+    <string name="name7">Gardenia jasminoides</string>
+
+    <string name="flower8">Coneflower</string>
+    <string name="name8">Echinacea purpurea</string>
+
+    <string name="flower9">Marigold</string>
+    <string name="name9">Calendula officinalis</string>
+
+    <string name="flower10">Zinnia</string>
+    <string name="name10">Zinnia</string>
+
+    <string name="flower11">Rose</string>
+    <string name="name11">Rosa</string>
+
+    <string name="flower12">Orchid</string>
+    <string name="name12">Orchidaceae</string>
+
+    <string name="flower13">Lilac</string>
+    <string name="name13">Syringa vulgaris</string>
+
+    <string name="flower14">Peony</string>
+    <string name="name14">Paeonia</string>
+
+    <string name="flower15">Chrysanthemum</string>
+    <string name="name15">Chrysanthemum</string>
+
+    <string name="flower16">Magnolia</string>
+    <string name="name16">Magnolia grandiflora</string>
+
+    <string name="flower17">Azalea</string>
+    <string name="name17">Rhododendron</string>
+
+    <string name="flower18">Camellia</string>
+    <string name="name18">Camellia japonica</string>
+
+    <string name="flower19">Geranium</string>
+    <string name="name19">Pelargonium</string>
+
+    <string name="flower20">Fuchsia</string>
+    <string name="name20">Fuchsia</string>
+
+    <string name="flower21">Begonia</string>
+    <string name="name21">Begonia</string>
+
+    <string name="flower22">Lavender Cotton</string>
+    <string name="name22">Santolina chamaecyparissus</string>
+
+    <string name="flower23">Snapdragon</string>
+    <string name="name23">Antirrhinum majus</string>
+
+    <string name="flower24">Forget-me-not</string>
+    <string name="name24">Myosotis</string>
+
+    <string name="flower25">Sweet Pea</string>
+    <string name="name25">Lathyrus odoratus</string>
+
+    <string name="flower26">Carnation</string>
+    <string name="name26">Dianthus caryophyllus</string>
+
+    <string name="flower27">Bluebell</string>
+    <string name="name27">Hyacinthoides non-scripta</string>
+
+    <string name="flower28">Buttercup</string>
+    <string name="name28">Ranunculus</string>
+
+    <string name="flower29">Hydrangea</string>
+    <string name="name29">Hydrangea macrophylla</string>
+
+    <string name="flower30">Petunia</string>
+    <string name="name30">Petunia</string>
+
+    <string name="expand_button_content_description">desc</string>
+
+
+    <string name="desc1">Lavender is an aromatic plant often used in perfumes and essential oils, valued for its calming scent.</string>
+    <string name="desc2">The sunflower is known for its large yellow blooms that follow the sun throughout the day.</string>
+    <string name="desc3">The tulip is a popular spring flower available in a wide range of vibrant colors.</string>
+    <string name="desc4">Hibiscus produces large, colorful flowers often used in teas and tropical decorations.</string>
+    <string name="desc5">The iris is an elegant flower with distinct petals, commonly found in decorative gardens.</string>
+    <string name="desc6">The daisy is a simple, delicate flower symbolizing purity and innocence.</string>
+    <string name="desc7">Gardenia has fragrant white blooms, highly valued in floral arrangements and tropical gardens.</string>
+    <string name="desc8">Coneflower is used both as an ornamental plant and in natural remedies to boost immunity.</string>
+    <string name="desc9">Marigolds are brightly colored flowers used in gardens and traditional medicinal preparations.</string>
+    <string name="desc10">Zinnia is a heat-tolerant flower available in a wide variety of bright colors.</string>
+    <string name="desc11">The rose is one of the most famous symbols of love and beauty worldwide.</string>
+    <string name="desc12">Orchid is an exotic flower admired for its unique shapes and vivid colors.</string>
+    <string name="desc13">Lilac releases a sweet fragrance in spring and is often planted as a decorative shrub.</string>
+    <string name="desc14">Peony has large, fragrant blooms popular in bouquets and ornamental gardens.</string>
+    <string name="desc15">Chrysanthemum is associated with autumn and symbolizes longevity in many cultures.</string>
+    <string name="desc16">Magnolia produces large, fragrant flowers and is often planted as an ornamental tree.</string>
+    <string name="desc17">Azalea is a shrub with colorful blooms, widely used in landscape design.</string>
+    <string name="desc18">Camellia has delicate flowers and glossy green leaves, adding elegance to gardens.</string>
+    <string name="desc19">Geranium is a hardy, fragrant flower popular in both gardens and window boxes.</string>
+    <string name="desc20">Fuchsia has pendulous, bell-shaped flowers that attract hummingbirds.</string>
+    <string name="desc21">Begonia is known for its bright flowers and attractive foliage.</string>
+    <string name="desc22">Lavender cotton is a drought-tolerant plant with silvery foliage and yellow blooms.</string>
+    <string name="desc23">Snapdragon has colorful flowers that resemble the face of a dragon.</string>
+    <string name="desc24">Forget-me-not is a small blue flower symbolizing remembrance and love.</string>
+    <string name="desc25">Sweet pea produces fragrant flowers in pastel shades, popular in cut arrangements.</string>
+    <string name="desc26">Carnation is a long-lasting flower often used in bouquets and floral decorations.</string>
+    <string name="desc27">Bluebell carpets woodlands in spring with delicate blue, bell-shaped flowers.</string>
+    <string name="desc28">Buttercup has bright yellow blooms that shine in meadows and fields.</string>
+    <string name="desc29">Hydrangea is a flowering shrub known for its large, clustered blooms.</string>
+    <string name="desc30">Petunia is a popular garden plant with trumpet-shaped flowers in many colors.</string>
+
+</resources>
